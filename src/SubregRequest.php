@@ -23,7 +23,7 @@ class SubregRequest
 
         try {
             $response = (new self)->call('Login', $params);
-        } catch (LoginFailedException|RequestFailedException|SoapFault $e) {
+        } catch (LoginFailedException|RequestFailedException $e) {
             throw new LoginFailedException(
                 'It was not possible to login to Subreg API. Exception: '.$e->getMessage()
             );
